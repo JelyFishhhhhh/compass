@@ -1,5 +1,6 @@
 import { createContext, useContext, useEffect, useState } from 'react'
 import schoolDeptEn from './school-dept-en.json'
+import { readStored, writeStored } from './storage.mjs'
 
 const LANG_KEY = 'compass-lang'
 
@@ -19,7 +20,6 @@ const STRINGS = {
     favOnly: '只看最愛',
     areaTree: '研究領域分類',
     areaFilter: '領域篩選：',
-    instituteLabel: '兼屬',
     instituteFilter: '所別篩選：',
     countSuffix: '位教授',
     website: '個人網頁',
@@ -73,7 +73,6 @@ const STRINGS = {
     favOnly: 'Favorites only',
     areaTree: 'Research Areas',
     areaFilter: 'Filters:',
-    instituteLabel: 'Also in',
     instituteFilter: 'Institute:',
     countSuffix: 'professors',
     website: 'Homepage',
@@ -137,10 +136,10 @@ const MONTHS_EN_SHORT = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug',
 const LangContext = createContext(null)
 
 export function LangProvider({ children }) {
-  const [lang, setLang] = useState(() => localStorage.getItem(LANG_KEY) ?? 'zh')
+  const [lang, setLang] = useState(() => readStored(LANG_KEY, 'zh'))
 
   useEffect(() => {
-    localStorage.setItem(LANG_KEY, lang)
+    writeStored(LANG_KEY, lang)
     document.documentElement.lang = lang === 'en' ? 'en' : 'zh-Hant'
   }, [lang])
 

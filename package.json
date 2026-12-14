@@ -6,8 +6,11 @@
     "dev": "vite",
     "build": "vite build",
     "preview": "vite preview",
-    "test": "node --test src/**/*.test.mjs",
+    "test": "ls src/*.test.mjs >/dev/null && node --test src/**/*.test.mjs",
     "validate": "node scripts/validate.mjs"
+  },
+  "engines": {
+    "node": ">=22"
   },
   "dependencies": {
     "react": "^19.1.0",

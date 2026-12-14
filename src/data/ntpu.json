@@ -7,7 +7,12 @@
       "title": "副教授兼系主任",
       "dept": "資訊工程學系",
       "deptType": "資工",
-      "areas": ["網路入侵防禦", "深度學習品質", "區塊鏈智慧合約", "物聯網路由"],
+      "areas": [
+        "網路入侵防禦",
+        "深度學習品質",
+        "區塊鏈智慧合約",
+        "物聯網路由"
+      ],
       "lab": "網路安全實驗室",
       "website": "http://web.ntpu.edu.tw/~tsengcyt/",
       "email": "tsengcyt@mail.ntpu.edu.tw",
@@ -19,7 +24,13 @@
       "title": "特聘教授兼研究發展處研發長",
       "dept": "資訊工程學系",
       "deptType": "資工",
-      "areas": ["人工智慧物聯網", "深度學習於通訊網路", "無線網路", "次世代行動網路", "邊緣計算"],
+      "areas": [
+        "人工智慧物聯網",
+        "深度學習於通訊網路",
+        "無線網路",
+        "次世代行動網路",
+        "邊緣計算"
+      ],
       "lab": "無線暨行動網路實驗室",
       "website": "http://www.csie.ntpu.edu.tw/~yschen/",
       "email": "yschen@mail.ntpu.edu.tw",
@@ -31,7 +42,12 @@
       "title": "特聘教授",
       "dept": "資訊工程學系",
       "deptType": "資工",
-      "areas": ["編碼技術", "密碼技術", "系統可靠度分析", "演算法"],
+      "areas": [
+        "編碼技術",
+        "密碼技術",
+        "系統可靠度分析",
+        "演算法"
+      ],
       "lab": "密碼編碼與計算理論實驗室",
       "website": "http://web.ntpu.edu.tw/~jcchang/",
       "email": "jcchang@mail.ntpu.edu.tw",
@@ -43,7 +59,14 @@
       "title": "特聘教授兼校長",
       "dept": "資訊工程學系",
       "deptType": "資工",
-      "areas": ["影像處理", "電腦視覺", "圖形識別", "智慧計算", "類神經網路", "深度學習"],
+      "areas": [
+        "影像處理",
+        "電腦視覺",
+        "圖形識別",
+        "智慧計算",
+        "類神經網路",
+        "深度學習"
+      ],
       "lab": "智慧型多媒體實驗室",
       "website": "http://www.csie.ntpu.edu.tw/~dalton/",
       "email": "dalton@mail.ntpu.edu.tw",
@@ -55,7 +78,13 @@
       "title": "特聘教授",
       "dept": "資訊工程學系",
       "deptType": "資工",
-      "areas": ["智慧醫療", "嵌入式系統", "穿戴式系統", "生醫訊號處理", "可攜式生醫電子系統設計"],
+      "areas": [
+        "智慧醫療",
+        "嵌入式系統",
+        "穿戴式系統",
+        "生醫訊號處理",
+        "可攜式生醫電子系統設計"
+      ],
       "lab": "嵌入式系統與應用實驗室",
       "website": "http://web.ntpu.edu.tw/~bslin/",
       "email": "bslin@mail.ntpu.edu.tw",
@@ -67,7 +96,11 @@
       "title": "特聘教授兼行政副校長",
       "dept": "資訊工程學系",
       "deptType": "資工",
-      "areas": ["雲端計算", "行動計算", "智慧計算"],
+      "areas": [
+        "雲端計算",
+        "行動計算",
+        "智慧計算"
+      ],
       "lab": "分散及行動計算實驗室",
       "website": "http://web.ntpu.edu.tw/~ysc/",
       "email": "ysc@mail.ntpu.edu.tw",
@@ -79,7 +112,10 @@
       "title": "教授",
       "dept": "資訊工程學系",
       "deptType": "資工",
-      "areas": ["電腦對局", "人工智慧"],
+      "areas": [
+        "電腦對局",
+        "人工智慧"
+      ],
       "lab": "電腦遊戲與智慧實驗室",
       "website": "http://web.ntpu.edu.tw/~jcchen/",
       "email": "jcchen@mail.ntpu.edu.tw",
@@ -91,7 +127,12 @@
       "title": "教授（借調至國立陽明交通大學光電學院院長）",
       "dept": "資訊工程學系",
       "deptType": "資工",
-      "areas": ["機器學習", "演算法", "計算理論", "可逆式資訊隱藏"],
+      "areas": [
+        "機器學習",
+        "演算法",
+        "計算理論",
+        "可逆式資訊隱藏"
+      ],
       "lab": "擬人智慧與計算理論實驗室",
       "website": "http://web.ntpu.edu.tw/~hsinlung/",
       "email": "hsinlung@mail.ntpu.edu.tw",
@@ -103,7 +144,12 @@
       "title": "副教授兼資訊中心行政組組長",
       "dept": "資訊工程學系",
       "deptType": "資工",
-      "areas": ["資料庫管理", "巨量資料探勘", "隱私保護資料分析", "社交計算"],
+      "areas": [
+        "資料庫管理",
+        "巨量資料探勘",
+        "隱私保護資料分析",
+        "社交計算"
+      ],
       "lab": "資料科學實驗室",
       "website": "http://web.ntpu.edu.tw/~hanatai/",
       "email": "hanatai@gmail.com",
@@ -115,7 +161,11 @@
       "title": "副教授",
       "dept": "資訊工程學系",
       "deptType": "資工",
-      "areas": ["圖形識別", "影像處理", "電腦視覺"],
+      "areas": [
+        "圖形識別",
+        "影像處理",
+        "電腦視覺"
+      ],
       "lab": "圖形識別實驗室",
       "website": "http://web.ntpu.edu.tw/~zfyang/",
       "email": "zfyang@mail.ntpu.edu.tw",
@@ -127,7 +177,12 @@
       "title": "助理教授",
       "dept": "資訊工程學系",
       "deptType": "資工",
-      "areas": ["電腦圖學", "延展實境", "數位視覺效果", "人工智慧"],
+      "areas": [
+        "電腦圖學",
+        "延展實境",
+        "數位視覺效果",
+        "人工智慧"
+      ],
       "lab": "多媒體視覺計算實驗室",
       "website": "https://kevincosner.github.io/",
       "email": "yutingwu@mail.ntpu.edu.tw",
@@ -139,7 +194,10 @@
       "title": "助理教授",
       "dept": "資訊工程學系",
       "deptType": "資工",
-      "areas": ["密碼學", "資料隱寫"],
+      "areas": [
+        "密碼學",
+        "資料隱寫"
+      ],
       "lab": "安全隱寫實驗室",
       "website": "",
       "email": "hjshiu@mail.ntpu.edu.tw",
@@ -151,7 +209,13 @@
       "title": "助理教授",
       "dept": "資訊工程學系",
       "deptType": "資工",
-      "areas": ["多視角三維場景重建", "多視角幾何學", "相機校正", "計算攝影學", "車用擴增實境導航"],
+      "areas": [
+        "多視角三維場景重建",
+        "多視角幾何學",
+        "相機校正",
+        "計算攝影學",
+        "車用擴增實境導航"
+      ],
       "lab": "三維電腦視覺與多媒體應用實驗室",
       "website": "https://sites.google.com/gm.ntpu.edu.tw/hslin",
       "email": "hongshianglin@gm.ntpu.edu.tw",
@@ -163,7 +227,15 @@
       "title": "教授兼所長",
       "dept": "資訊管理研究所",
       "deptType": "資管",
-      "areas": ["人工智慧", "生成式AI", "永續綠色金融科技", "大數據分析", "電子商務", "資訊系統評量", "生物醫學資訊"],
+      "areas": [
+        "人工智慧",
+        "生成式AI",
+        "永續綠色金融科技",
+        "大數據分析",
+        "電子商務",
+        "資訊系統評量",
+        "生物醫學資訊"
+      ],
       "lab": "",
       "website": "https://web.ntpu.edu.tw/~myday/cindex.htm",
       "email": "myday@gm.ntpu.edu.tw",
@@ -175,7 +247,12 @@
       "title": "特聘教授兼資訊中心主任",
       "dept": "資訊管理研究所",
       "deptType": "資管",
-      "areas": ["資訊網路行銷", "網路行為", "電子商務", "知識管理"],
+      "areas": [
+        "資訊網路行銷",
+        "網路行為",
+        "電子商務",
+        "知識管理"
+      ],
       "lab": "",
       "website": "http://www.wangson.idv.tw",
       "email": "wangson@mail.ntpu.edu.tw",
@@ -187,7 +264,14 @@
       "title": "特聘教授兼資訊中心作業組組長",
       "dept": "資訊管理研究所",
       "deptType": "資管",
-      "areas": ["資訊安全防護", "區塊鏈資安技術與應用", "AI資訊安全", "金融科技安全", "物聯網安全", "資訊安全管理"],
+      "areas": [
+        "資訊安全防護",
+        "區塊鏈資安技術與應用",
+        "AI資訊安全",
+        "金融科技安全",
+        "物聯網安全",
+        "資訊安全管理"
+      ],
       "lab": "",
       "website": "",
       "email": "wjtsaur@mail.ntpu.edu.tw",
@@ -199,7 +283,12 @@
       "title": "教授",
       "dept": "資訊管理研究所",
       "deptType": "資管",
-      "areas": ["雲端運算", "行動商務技術", "RFID整合應用", "無線通訊網路"],
+      "areas": [
+        "雲端運算",
+        "行動商務技術",
+        "RFID整合應用",
+        "無線通訊網路"
+      ],
       "lab": "",
       "website": "http://web.ntpu.edu.tw/~yeanfu/",
       "email": "yeanfu@mail.ntpu.edu.tw",
@@ -211,7 +300,11 @@
       "title": "副教授",
       "dept": "資訊管理研究所",
       "deptType": "資管",
-      "areas": ["社群媒體與行銷溝通", "數位轉型與科技接受", "消費者心理與行為"],
+      "areas": [
+        "社群媒體與行銷溝通",
+        "數位轉型與科技接受",
+        "消費者心理與行為"
+      ],
       "lab": "",
       "website": "https://claudiapan.cc/status",
       "email": "claudiapan@mail.ntpu.edu.tw",
@@ -223,7 +316,13 @@
       "title": "助理教授",
       "dept": "資訊管理研究所",
       "deptType": "資管",
-      "areas": ["無線通訊與網路", "智慧計費", "雲端運算", "虛擬實境", "物聯網"],
+      "areas": [
+        "無線通訊與網路",
+        "智慧計費",
+        "雲端運算",
+        "虛擬實境",
+        "物聯網"
+      ],
       "lab": "",
       "website": "http://web.ntpu.edu.tw/~hshuang",
       "email": "hshuang@gm.ntpu.edu.tw",
@@ -235,7 +334,11 @@
       "title": "教授兼系主任",
       "dept": "通訊工程學系",
       "deptType": "偏所",
-      "areas": ["無線通訊系統", "信號偵測", "通道估計"],
+      "areas": [
+        "無線通訊系統",
+        "信號偵測",
+        "通道估計"
+      ],
       "lab": "行動通訊實驗室",
       "website": "https://web.ntpu.edu.tw/~cywei/",
       "email": "cywei@mail.ntpu.edu.tw",
@@ -247,7 +350,11 @@
       "title": "教授",
       "dept": "通訊工程學系",
       "deptType": "偏所",
-      "areas": ["訊號處理", "通訊系統", "數位系統設計"],
+      "areas": [
+        "訊號處理",
+        "通訊系統",
+        "數位系統設計"
+      ],
       "lab": "系統及整合應用實驗室",
       "website": "http://web.ntpu.edu.tw/~htpai/",
       "email": "htpai@mail.ntpu.edu.tw",
@@ -259,7 +366,12 @@
       "title": "副教授",
       "dept": "通訊工程學系",
       "deptType": "偏所",
-      "areas": ["語音處理", "自然語言處理", "圖形辨識", "音訊處理"],
+      "areas": [
+        "語音處理",
+        "自然語言處理",
+        "圖形辨識",
+        "音訊處理"
+      ],
       "lab": "語音暨多媒體訊號處理實驗室",
       "website": "https://web.ntpu.edu.tw/~cychiang/",
       "email": "cychiang@mail.ntpu.edu.tw",
@@ -271,7 +383,11 @@
       "title": "副教授",
       "dept": "通訊工程學系",
       "deptType": "偏所",
-      "areas": ["通訊線路與系統", "無線通訊傳播", "RF/微波/毫波IC設計"],
+      "areas": [
+        "通訊線路與系統",
+        "無線通訊傳播",
+        "RF/微波/毫波IC設計"
+      ],
       "lab": "高頻通訊實驗室",
       "website": "https://ntpumcsl.wixsite.com/mcsl/advisor",
       "email": "tikuyu@gmail.com",
@@ -283,7 +399,12 @@
       "title": "副教授",
       "dept": "通訊工程學系",
       "deptType": "偏所",
-      "areas": ["隨機網路", "排隊理論", "賽局理論與機制設計", "近似演算法與競爭分析"],
+      "areas": [
+        "隨機網路",
+        "排隊理論",
+        "賽局理論與機制設計",
+        "近似演算法與競爭分析"
+      ],
       "lab": "通訊網路實驗室",
       "website": "https://sites.google.com/site/yupinhsutw/",
       "email": "yupinhsu@mail.ntpu.edu.tw",
@@ -295,7 +416,13 @@
       "title": "副教授",
       "dept": "通訊工程學系",
       "deptType": "偏所",
-      "areas": ["光纖/微波/毫米波傳輸系統", "光通訊系統整合", "自由空間光通訊", "主/被動光纖元件研製", "水下通訊技術"],
+      "areas": [
+        "光纖/微波/毫米波傳輸系統",
+        "光通訊系統整合",
+        "自由空間光通訊",
+        "主/被動光纖元件研製",
+        "水下通訊技術"
+      ],
       "lab": "光通訊系統實驗室",
       "website": "http://web.ntpu.edu.tw/~cyli/",
       "email": "cyli@mail.ntpu.edu.tw",
@@ -307,7 +434,11 @@
       "title": "助理教授",
       "dept": "通訊工程學系",
       "deptType": "偏所",
-      "areas": ["信號處理", "影像處理", "消息理論"],
+      "areas": [
+        "信號處理",
+        "影像處理",
+        "消息理論"
+      ],
       "lab": "數位訊號處理及應用實驗室",
       "website": "http://web.ntpu.edu.tw/~phwang/",
       "email": "phwang@gm.ntpu.edu.tw",
@@ -319,7 +450,11 @@
       "title": "助理教授",
       "dept": "通訊工程學系",
       "deptType": "偏所",
-      "areas": ["數位訊號處理", "無線/有線通訊", "混合訊號處理"],
+      "areas": [
+        "數位訊號處理",
+        "無線/有線通訊",
+        "混合訊號處理"
+      ],
       "lab": "統計訊號處理實驗室",
       "website": "https://sites.google.com/gm.ntpu.edu.tw/juei-chin-shen/home",
       "email": "jcshen@gm.ntpu.edu.tw",
@@ -331,7 +466,11 @@
       "title": "助理教授",
       "dept": "通訊工程學系",
       "deptType": "偏所",
-      "areas": ["協作式通訊", "消息理論", "序列改變偵測技術"],
+      "areas": [
+        "協作式通訊",
+        "消息理論",
+        "序列改變偵測技術"
+      ],
       "lab": "無線智慧感知通訊實驗室",
       "website": "",
       "email": "whli@mail.ntpu.edu.tw",
@@ -343,7 +482,12 @@
       "title": "特聘教授兼系主任",
       "dept": "電機工程學系",
       "deptType": "電機",
-      "areas": ["可規劃邏輯電路設計", "數位晶片設計", "影像處理", "嵌入式系統"],
+      "areas": [
+        "可規劃邏輯電路設計",
+        "數位晶片設計",
+        "影像處理",
+        "嵌入式系統"
+      ],
       "lab": "",
       "website": "https://ccsunisme.github.io/resume.github.io/index.html",
       "email": "",
@@ -355,9 +499,14 @@
       "title": "特聘教授",
       "dept": "電機工程學系",
       "deptType": "電機",
-      "areas": ["可靠度工程", "容錯系統設計與分析", "車載高速網路", "智慧車電系統設計"],
+      "areas": [
+        "可靠度工程",
+        "容錯系統設計與分析",
+        "車載高速網路",
+        "智慧車電系統設計"
+      ],
       "lab": "",
-      "website": "https://web.ntpu.edu.tw/~cyyang/#/director",
+      "website": "",
       "email": "",
       "highlights": "",
       "notes": ""
@@ -367,7 +516,13 @@
       "title": "教授",
       "dept": "電機工程學系",
       "deptType": "電機",
-      "areas": ["機器學習", "智慧機器人", "車輛導航", "車輛控制系統", "生物機電"],
+      "areas": [
+        "機器學習",
+        "智慧機器人",
+        "車輛導航",
+        "車輛控制系統",
+        "生物機電"
+      ],
       "lab": "",
       "website": "https://web.ntpu.edu.tw/~cyyang/#/director",
       "email": "",
@@ -379,7 +534,9 @@
       "title": "教授",
       "dept": "電機工程學系",
       "deptType": "電機",
-      "areas": ["訊號處理"],
+      "areas": [
+        "訊號處理"
+      ],
       "lab": "",
       "website": "https://web.ntpu.edu.tw/~snyao/",
       "email": "",
@@ -391,7 +548,14 @@
       "title": "助理教授",
       "dept": "電機工程學系",
       "deptType": "電機",
-      "areas": ["電腦視覺", "人工智慧物聯網", "機器學習", "深度學習", "影像處理", "邊緣運算"],
+      "areas": [
+        "電腦視覺",
+        "人工智慧物聯網",
+        "機器學習",
+        "深度學習",
+        "影像處理",
+        "邊緣運算"
+      ],
       "lab": "",
       "website": "https://seillab.org/",
       "email": "",
@@ -403,7 +567,12 @@
       "title": "助理教授",
       "dept": "電機工程學系",
       "deptType": "電機",
-      "areas": ["微分賽局與多目標最佳化", "隨機控制", "強健控制", "自駕車決策控制與路徑規劃"],
+      "areas": [
+        "微分賽局與多目標最佳化",
+        "隨機控制",
+        "強健控制",
+        "自駕車決策控制與路徑規劃"
+      ],
       "lab": "",
       "website": "",
       "email": "",
