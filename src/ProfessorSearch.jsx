@@ -2,6 +2,7 @@ import { useMemo, useState } from 'react'
 import { professors, schools } from './data.js'
 import { tags, tagIndex } from './tags.js'
 import { filterProfessors, unitsOf } from './filter.mjs'
+import { readStoredJson, writeStoredJson } from './storage.mjs'
 import { canonicalOf, displayArea } from './area-display.mjs'
 import { areaI18n } from './area-i18n.js'
 import { useLang } from './i18n.jsx'
@@ -17,13 +18,7 @@ const profId = (p) => `${p.school}-${p.dept}-${p.name}`
 const ROOTS = tags.filter((t) => t.parent === null)
 const childrenOf = (name) => tags.filter((t) => t.parent === name)
 
-const loadFavs = () => {
-  try {
-    return new Set(JSON.parse(localStorage.getItem(FAV_KEY)) ?? [])
-  } catch {
-    return new Set()
-  }
-}
+const loadFavs = () => new Set(readStoredJson(FAV_KEY, []))
 
 export default function ProfessorSearch() {
   const { t, lang, deptType, title, school: schoolName, dept: deptName, profName } = useLang()
@@ -44,7 +39,7 @@ export default function ProfessorSearch() {
     if (next.has(id)) next.delete(id)
     else next.add(id)
     setFavs(next)
-    localStorage.setItem(FAV_KEY, JSON.stringify([...next]))
+    writeStoredJson(FAV_KEY, [...next])
   }
 
   const results = useMemo(

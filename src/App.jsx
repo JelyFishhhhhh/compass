@@ -2,21 +2,20 @@ import { useEffect, useState } from 'react'
 import { LangProvider, useLang } from './i18n.jsx'
 import ProfessorSearch from './ProfessorSearch.jsx'
 import ScheduleView from './ScheduleView.jsx'
+import { readStored, writeStored } from './storage.mjs'
 
 const THEME_KEY = 'compass-theme'
 
 function Shell() {
   const { t, lang, toggleLang } = useLang()
   const [tab, setTab] = useState('profs')
-  const [theme, setTheme] = useState(
-    () =>
-      localStorage.getItem(THEME_KEY) ??
-      (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'),
+  const [theme, setTheme] = useState(() =>
+    readStored(THEME_KEY) ?? (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'),
   )
 
   useEffect(() => {
     document.documentElement.dataset.theme = theme
-    localStorage.setItem(THEME_KEY, theme)
+    writeStored(THEME_KEY, theme)
   }, [theme])
 
   const tabs = [
